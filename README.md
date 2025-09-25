@@ -14,16 +14,19 @@ This project demonstrates Object-Oriented Programming concepts, Java SE librarie
 ---
 
 ## How to Install Java on Windows
+<img width="660" height="530" alt="image" src="https://github.com/user-attachments/assets/e23e9ac2-db09-41f2-b80f-20fc68088d41" />
 
 ### Step 1: Download JDK
 - Visit the official Oracle website: [Oracle Java Downloads](https://www.oracle.com/in/java/).
 - Click on **Download Java**.
 - Choose the **Windows x64 Installer**.
+<img width="660" height="371" alt="image" src="https://github.com/user-attachments/assets/93d539e5-2bfe-41d6-94b9-b5bfd403edab" />
 
 ### Step 2: Install JDK
 - Open your **Downloads** folder.
 - Double-click the installer (e.g., `jdk-25_windows-x64_bin.exe`).
 - Follow the wizard and install.
+<img width="658" height="532" alt="image" src="https://github.com/user-attachments/assets/e1690bb0-3e8a-4772-abca-a4b33306226e" />
 
 ### Step 3: Configure Environment Variables
 - Navigate to:  
@@ -31,6 +34,7 @@ This project demonstrates Object-Oriented Programming concepts, Java SE librarie
   (replace version if different).
 - Copy the path.
 - Open **Environment Variables** → Edit **Path** → Add the copied path → Save.
+<img width="526" height="557" alt="image" src="https://github.com/user-attachments/assets/51353060-c84e-43f3-a1fa-ec0f8f52ee59" />
 
 ### Step 4: Verify Installation
 Open **Command Prompt** and run:
